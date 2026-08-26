@@ -17,6 +17,7 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2607.08681"><img src="https://img.shields.io/badge/arXiv-2607.08681-b31b1b.svg" alt="arXiv"></a>
   <a href="https://openreview.net/forum?id=XcWTS5iVvY"><img src="https://img.shields.io/badge/OpenReview-Paper-red.svg" alt="OpenReview"></a>
   <a href="https://github.com/yxu-dev/SolarChain-Eval"><img src="https://img.shields.io/badge/GitHub-Code-blue.svg" alt="GitHub"></a>
   <a href="https://huggingface.co/datasets/ThomasXu/solarchain-eval"><img src="https://img.shields.io/badge/HuggingFace-Dataset-yellow.svg" alt="Hugging Face Dataset"></a>
